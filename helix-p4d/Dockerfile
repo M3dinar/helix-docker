@@ -23,7 +23,7 @@ RUN apt-get update && \
 RUN wget -qO - https://package.perforce.com/perforce.pubkey | gpg --dearmor -o /etc/apt/keyrings/perforce.gpg && \
   echo "deb [signed-by=/etc/apt/keyrings/perforce.gpg] http://package.perforce.com/apt/ubuntu resolute release" > /etc/apt/sources.list.d/perforce.list && \
   apt-get update && \
-  apt-get install -y helix-p4d=2026.1-3089746~resolute
+  apt-get install -y helix-p4d=2026.2-3151160~resolute
 
 RUN apt-get remove -y wget gnupg && \
   apt-get autoremove -y && \
